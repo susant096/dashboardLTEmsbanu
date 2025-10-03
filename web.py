@@ -58,5 +58,9 @@ def formpenjualan():
 def datapenjualan():
     return render_template('datapenjualan.html',menu='penjualan',submenu='data')
 
+@app.route('/maps')
+def maps():
+    return render_template('maps.html')
+
 if __name__ == "__main__":
     app.run(debug=True)
