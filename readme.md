@@ -2,6 +2,9 @@ PETUNJUK
 python -m venv venv
 pip install -r requirements.txt
 
+MENJALANKAN VENV
+venv\Scripts\activate
+
 
 CARA MIGRASI
 Inisialisasi migration -> flask db init
@@ -11,4 +14,4 @@ rollback migrasi -> flask db downgrade
 
 
 UPDATE PAKET
-pip freeze > requirements.txt untuk update packet baru
+pip freeze > requirements.txt --> untuk update packet baru

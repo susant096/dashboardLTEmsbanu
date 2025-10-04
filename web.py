@@ -16,24 +16,19 @@ migrate = Migrate(app, db)
 
 class Masterbarang(db.Model):
     id = db.Column(db.Integer, primary_key=True)
-    kodebarang = db.Column(db.String(255), nullable=False)
-    namabarang = db.Column(db.String(255), nullable=False)
+    kode_barang = db.Column(db.String(255), nullable=False)
+    nama_barang = db.Column(db.String(255), nullable=False)
     harga = db.Column(db.Integer, nullable=False)
     stok = db.Column(db.Integer, nullable=False)
 
 class Mastersupplier(db.Model):
     id = db.Column(db.Integer, primary_key=True)
-    kodebarang = db.Column(db.String(255), nullable=False)
-    namabarang = db.Column(db.String(255), nullable=False)
-    harga = db.Column(db.Integer, nullable=False)
-    stok = db.Column(db.Integer, nullable=False)
+    nama_supplier = db.Column(db.String(255), nullable=False)
+    alamat_supplier = db.Column(db.String(255), nullable=False)
 
 class Masterpelanggan(db.Model):
     id = db.Column(db.Integer, primary_key=True)
-    kodebarang = db.Column(db.String(255), nullable=False)
-    namabarang = db.Column(db.String(255), nullable=False)
-    harga = db.Column(db.Integer, nullable=False)
-    stok = db.Column(db.Integer, nullable=False)
+    nama_pelanggan = db.Column(db.String(255), nullable=False)
 
 # mydb = mysql.connector.connect(
 #        host="localhost",
